@@ -14,9 +14,7 @@
    cd QuantRadSim
 
 
----
-
-## **Page 2 – User Interface Guide**
+User Interface Guide**
 ```markdown
 # User Interface Guide
 
