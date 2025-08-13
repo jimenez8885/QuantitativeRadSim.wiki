@@ -11,3 +11,6 @@ A: Not yet, but motion artifacts could be added.
 
 **Q: Can I export as video?**  
 A: Planned feature — will allow MP4 or GIF export.
+
+**Q: Is this Open Source?**  
+A: Yes, fully open source.
