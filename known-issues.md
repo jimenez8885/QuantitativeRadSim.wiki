@@ -1,7 +1,6 @@
 # Known Issues Directory
 
-This page lists all currently known issues for the project.  
-Click on an issue title to view full details further down the page.
+This page lists all currently known issues in qRAD. If you find a bug please do not hesitate to contact me.
 
 ---
 
@@ -9,7 +8,7 @@ Click on an issue title to view full details further down the page.
 
 | ID     | Title | Type | Status | Date Found |
 |--------|-------|----------|--------|------------|
-| [#001](#001-gif-export-errors) | GIF Export Errors | Bug | In Progress | 2025-08-12 |
+| #001 | GIF Export Errors | Bug | In Progress | 2025-08-12 |
 
 ---
 
