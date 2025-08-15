@@ -1,4 +1,4 @@
-# 📚 QuantRadSim Wiki
+# QuantRadSim Wiki
 
 ## Overview
 - [Home](Home)
