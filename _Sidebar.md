@@ -14,5 +14,9 @@
 ## Development
 - [How the Code Works](How-the-Code-Works)
 
+## Known Issues
+- [Known Issues](known-issues)
+
 ## Help
 - [FAQ](FAQ)
+
