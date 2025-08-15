@@ -75,4 +75,4 @@ The simulation uses a color-coded heatmap to represent tracer concentration and 
 - **Red/Yellow** = high tracer concentration / high dose.
 - **Blue/Green** = low tracer concentration / low dose.
 
-This allows users to visually understand the relationship between dose, tracer distribution, and treatment outcomes.
+This allows users to visually understand the relationship between dose, tracer distribution, and treatment outcomes. More options will be released at a later date. 
